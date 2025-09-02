@@ -1,1 +1,1 @@
-# Vaishnavi_Nawale-news-hub
+# Vaishnavi_Nawale/news-hub
